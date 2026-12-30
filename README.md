@@ -1,6 +1,6 @@
 # Alper Kesmer
 
-Software Engineering Student | Mobile App Developer
+Software Engineering Student | Mobile Apps | AI Agents
 
 I study Software Engineering at the University of Europe for Applied Sciences and live in Berlin.
 
@@ -9,7 +9,7 @@ I study Software Engineering at the University of Europe for Applied Sciences an
 **Mobile:** React Native, Expo<br>
 **Backend:** Supabase, PostgreSQL (basic)<br>
 **Languages:** JavaScript, TypeScript, Python, Java (basic)<br>
-**AI:** Claude, Gemini, DeepSeek, Kimi, agent workflows
+**AI:** AI Agents, Agent Orchestration, Context Engineering, Claude, Gemini, DeepSeek, Kimi
 
 ## Projects
 
