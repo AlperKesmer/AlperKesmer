@@ -13,8 +13,8 @@ I study Software Engineering at the University of Europe for Applied Sciences an
 
 ## Projects
 
-**[Am I Drunk?](https://github.com/AlperKesmer/am-i-drunk)** | [On the App Store](https://apps.apple.com/tr/app/kafam-nas%C4%B1l/id6818615231)<br>
-Reflex, memory and party games for iPhone. Friends can join a group with a code and see who got home safely. Called Kafam Nasıl in Turkish.<br>
+**[Kafam Nasıl](https://github.com/AlperKesmer/kafam-nasil)** | [On the App Store](https://apps.apple.com/tr/app/kafam-nas%C4%B1l/id6818615231)<br>
+Reflex, memory and party games for iPhone. Friends can join a group with a code and see who got home safely.<br>
 *React Native, Expo, Supabase*
 
 **[Dizdize](https://github.com/AlperKesmer/dizdize)** | In development<br>
