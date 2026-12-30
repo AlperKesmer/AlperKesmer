@@ -13,7 +13,7 @@ I study Software Engineering at the University of Europe for Applied Sciences an
 
 ## Projects
 
-**[Kafam Nasıl](https://github.com/AlperKesmer/kafam-nasil)** | [On the App Store](https://apps.apple.com/tr/app/kafam-nas%C4%B1l/id6818615231)<br>
+**[Kafam Nasıl](https://github.com/AlperKesmer/kafam-nasil)** | [On the App Store](https://apps.apple.com/de/app/am-i-drunk-reflex-game/id6818615231)<br>
 Reflex, memory and party games for iPhone. Friends can join a group with a code and see who got home safely.<br>
 *React Native, Expo, Supabase*
 
@@ -35,4 +35,4 @@ Looking for a mandatory internship.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/alperkesmer) | imalperkesmer@gmail.com
+[LinkedIn](https://www.linkedin.com/in/alperkesmer/) | imalperkesmer@gmail.com
