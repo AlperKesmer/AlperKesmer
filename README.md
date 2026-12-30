@@ -2,7 +2,7 @@
 
 Software Engineering Student | Mobile App Developer
 
-I study Software Engineering at the University of Europe for Applied Sciences and live in Berlin. I like taking an app from the first idea to the App Store, and I use AI coding agents along the way.
+I study Software Engineering at the University of Europe for Applied Sciences and live in Berlin.
 
 ## Tech Stack
 
@@ -31,7 +31,7 @@ Desktop quiz on four Java topics. Reads questions from a file and saves the resu
 
 ## Currently
 
-Looking for a mandatory internship and learning more about AI agents.
+Looking for a mandatory internship.
 
 ## Contact
 
